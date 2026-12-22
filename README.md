@@ -86,27 +86,27 @@ Three statistical tests are implemented:
 
 ### Nifty 50 Daily Returns
 
-![Daily Returns](figures/daily_returns.png)
+![Daily Returns](daily_returns.png)
 
 ### Squared Daily Returns
 
-![Squared Returns](figures/squared_returns.png)
+![Squared Returns](squared_returns.png)
 
 ### Return Distribution
 
-![Return Distribution](figures/return_distribution.png)
+![Return Distribution](return_distribution.png)
 
 ### EWMA Volatility
 
-![EWMA Volatility](figures/ewma_volatility.png)
+![EWMA Volatility](ewma_volatility.png)
 
 ### LightGBM Feature Importance
 
-![LightGBM Feature Importance](figures/lightgbm_feature_importance.png)
+![LightGBM Feature Importance](lightgbm_feature_importance.png)
 
 ### GJR-GARCH-t VaR Backtesting
 
-![VaR Backtesting](figures/gjr_garch_var_backtesting.png)
+![VaR Backtesting](gjr_garch_var_backtesting.png)
 ### Volatility Forecasting Performance
 
 | Model | QLIKE | MSE |
