@@ -106,7 +106,7 @@ Three statistical tests are implemented:
 
 ### GJR-GARCH-t VaR Backtesting
 
-![VaR Backtesting]("2.png")
+![VaR Backtesting](gjr_garch_var_backtesting_v2)
 ### Volatility Forecasting Performance
 
 | Model | QLIKE | MSE |
